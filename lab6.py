@@ -1,3 +1,4 @@
+import sys
 name = sys.argu[1]
 usn = sys.argu[2]
 college = sys.arg[3]
