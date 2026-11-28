@@ -1,4 +1,4 @@
-from lab6.py import student_details
+from lab6 import student_details
 
 def test_student_details():
     s = student_details("Asha", "01FE25BCA101", "ABC College", "Hubballi")
